@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration</title>
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        /* * {
+            border: 1px solid red;
+        } */
+
+        body {
+            background-image: radial-gradient(circle farthest-corner at 50.3% 47.3%, rgba(113, 42, 92, 1) 0.1%, rgba(40, 25, 46, 1) 90%);
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            font-family: sans-serif;
+            position: relative;
+        }
+
+        marquee {
+            margin-top: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            color: violet;
+            padding: 10px 0;
+            background-color: rgba(0, 0, 0, 0.2);
+        }
+
+        .borderdiv {
+            background-image: radial-gradient(circle at center, rgba(200, 100, 180, 0.3), rgba(30, 15, 40, 0.9));
+            border-radius: 30px;
+            padding: 10px 50px 50px 50px;
+            display: inline-block;
+            border: 2px solid violet;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 70%;
+            box-sizing: border-box;
+        }
+
+        .form-container {
+            background-color: black;
+            color: grey;
+            width: 60%;
+            border-radius: 25px;
+            border: 1px solid violet;
+            padding: 20px;
+        }
+
+        .borderdiv h2 {
+            color: white;
+            text-align: center;
+        }
+
+        .form-row {
+            display: flex;
+            /* justify-content: space-between; */
+            align-items: center;
+            margin: 12px 0;
+            /* gap: 20px; */
+        }
+
+        .form-row label {
+            flex: 1;
+            color: white;
+            text-align: left;
+        }
+
+        .form-row input,
+        .form-row div {
+            flex: 2;
+        }
+
+        .form-row input[type="text"],
+        .form-row input[type="email"],
+        .form-row input[type="password"],
+        .form-row input[type="number"],
+        .form-row input[type="date"],
+        .form-row input[type="file"] {
+            padding: 7px;
+            border-radius: 25px;
+            border: 1px solid violet;
+            background-color: inherit;
+            color: white;
+        }
+
+        .form-row input::placeholder {
+            text-align: center;
+            color: grey;
+        }
+
+        .form-row input[type="radio"],
+        .form-row input[type="checkbox"] {
+            width: auto;
+            margin-right: 10px;
+        }
+
+        .form-field button {
+            border: 1px solid black;
+            background-color: rgb(65, 10, 65);
+            color: white;
+            border-radius: 35px;
+            padding: 8px 16px;
+            margin: 5px;
+            transition: 0.3s ease;
+        }
+
+        .form-field button:hover {
+            color: blueviolet;
+            cursor: pointer;
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        .form-field {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .borderdiv p {
+            color: white;
+            text-align: center;
+        }
+
+        .flex-wrapper {
+            display: flex;
+            gap: 30px;
+        }
+
+        .about-box {
+            background-color: black;
+            color: grey;
+            width: 30%;
+            border-radius: 25px;
+            border: 1px solid violet;
+            padding: 20px;
+
+            margin-top: 90px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 50%;
+        }
+
+        .about-box h3 {
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <marquee direction="left" scrollamount="8">
+        HELLO YOU! Welcome to Priya's first Web-Page developed with an idea of creating a login-page! Hope you are
+        liking it!!
+    </marquee>
+
+    <div class="borderdiv">
+        <h2>REGISTRATION FORM</h2>
+
+
+        <div class="flex-wrapper">
+
+            <form action="" class="form-container">
+
+                <div class="form-row">
+                    <label>Enter your Name:</label>
+                    <input type="text" placeholder="eg: Sri Hari Priya P" required>
+                </div>
+
+                <div class="form-row">
+                    <label>Enter your e-Mail ID:</label>
+                    <input type="email" placeholder="eg: priya@gmail.com" required>
+                </div>
+
+                <div class="form-row">
+                    <label>Set Password:</label>
+                    <input type="password" placeholder="eg: Hello123" required>
+                </div>
+
+                <div class="form-row">
+                    <label>Confirm Password:</label>
+                    <input type="password" placeholder="eg: Hello123" required>
+                </div>
+
+                <div class="form-row">
+                    <label>Gender:</label>
+                    <div>
+                        <input type="radio" name="g"> Male
+                        <input type="radio" name="g"> Female
+                        <input type="radio" name="g"> Other
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <label>Your Study:</label>
+                    <div>
+                        <input type="checkbox">10th
+                        <input type="checkbox">Diploma
+                        <input type="checkbox">Inter
+                        <input type="checkbox">BTech
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <label>Enter your number:</label>
+                    <input type="number" placeholder="eg: 0123456789" required>
+                </div>
+
+                <div class="form-row">
+                    <label>Enter your DOB:</label>
+                    <input type="date">
+                </div>
+
+                <div class="form-row">
+                    <label>Upload your identity:</label>
+                    <input type="file">
+                </div>
+
+                <p><input type="checkbox">Please check that you entered your respective accurate details!</p>
+
+                <div class="form-field">
+                    <a href="./login.html" target="_blank">
+                        <button type="button">SUBMIT</button>
+                    </a>
+                </div>
+            </form>
+
+            <div class="about-box">
+                <h3>ABOUT US:</h3>
+                <p style="color:white;">This is a demo registration page designed by Priya using HTML & CSS. It's built
+                    with love and learning!</p>
+                <p>GOO!!!!</p>
+                <p>Fill in the details of the form and click on the submit button to register and to get re-directed
+                    into the next page taht i "tried" to create!</p>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>
